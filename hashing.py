@@ -26,6 +26,5 @@ usr_path = "G:/Test/New Text Document.txt"
 path = Path(usr_path)
 
 
-
 hsh, err = compute_file_hash(path)
 print(hsh, err)
