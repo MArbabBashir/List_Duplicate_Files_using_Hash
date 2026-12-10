@@ -1,3 +1,4 @@
+
 # Duplicate File Finder (Read-Only Hashing CLI)
 
 A read-only Python command-line utility that scans a target directory recursively, groups files by byte size, streams candidate files in chunks to compute SHA-256 hashes, identifies exact duplicates, and calculates reclaimable disk space without modifying or deleting any files.

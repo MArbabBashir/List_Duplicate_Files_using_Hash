@@ -24,6 +24,8 @@ def compute_file_hash(
 
 usr_path = "G:/Test/New Text Document.txt"
 path = Path(usr_path)
-hash, err = compute_file_hash(path)
 
-print(hash, err)
+
+
+hsh, err = compute_file_hash(path)
+print(hsh, err)
